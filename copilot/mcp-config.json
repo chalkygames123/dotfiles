@@ -27,16 +27,6 @@
 			],
 			"tools": ["*"]
 		},
-		"cloudflare": {
-			"type": "http",
-			"url": "https://mcp.cloudflare.com/mcp",
-			"tools": ["*"]
-		},
-		"figma": {
-			"type": "http",
-			"url": "https://mcp.figma.com/mcp",
-			"tools": ["*"]
-		},
 		"heroui-pro": {
 			"type": "http",
 			"url": "https://mcp.heroui.pro/mcp",
@@ -54,11 +44,6 @@
 		"resend": {
 			"type": "http",
 			"url": "https://mcp.resend.com/mcp",
-			"tools": ["*"]
-		},
-		"supabase": {
-			"type": "http",
-			"url": "https://mcp.supabase.com/mcp?features=docs%2Caccount%2Cdatabase%2Cdebugging%2Cdevelopment%2Cfunctions%2Cbranching",
 			"tools": ["*"]
 		}
 	}
