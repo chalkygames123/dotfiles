@@ -41,6 +41,11 @@
 			"args": ["@react-aria/mcp"],
 			"tools": ["*"]
 		},
+		"recraft": {
+			"type": "http",
+			"url": "https://mcp.recraft.ai/mcp",
+			"tools": ["*"]
+		},
 		"resend": {
 			"type": "http",
 			"url": "https://mcp.resend.com/mcp",
