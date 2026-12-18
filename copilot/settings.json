@@ -2,5 +2,6 @@
   "enabledPlugins": {
     "browser-use": true
   },
-  "model": "auto"
+  "model": "auto",
+  "includeCoAuthoredBy": false
 }
