@@ -1,6 +1,7 @@
 {
   "enabledPlugins": {
-    "browser-use": true
+    "browser-use": true,
+    "computer-use": true
   },
   "model": "auto",
   "includeCoAuthoredBy": false
