@@ -11,6 +11,7 @@ export EDITOR="vim"
 export FZF_DEFAULT_COMMAND="fd --hidden --follow --exclude=.git --type=file --color=always"
 export FZF_DEFAULT_OPTS="--ansi"
 export LANG="ja_JP.UTF-8"
+export LC_MESSAGES=C
 export LESSHISTFILE="-"
 export NODE_REPL_HISTORY=""
 export PNPM_HOME="$HOME/.local/share/pnpm"
